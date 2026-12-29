@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeanBloom Coffee | Fresh Every Day</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #fffaf3;
+            color: #382719;
+        }
+        header {
+            background: #382719;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        header h2 { color: #e8bb78; }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #ead7bb;
+        }
+        .hero h1 { font-size: 42px; margin-bottom: 18px; }
+        .hero p { font-size: 18px; margin-bottom: 25px; }
+        .btn {
+            display: inline-block;
+            background: #754a29;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        section { padding: 55px 8%; text-align: center; }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .product {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            width: 240px;
+            box-shadow: 0 3px 12px #0001;
+        }
+        .product .emoji { font-size: 45px; }
+        .product h3 { margin: 15px 0; }
+        #contact { background: #ead7bb; }
+        footer {
+            background: #382719;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        @media(max-width: 600px) {
+            .hero h1 { font-size: 30px; }
+            nav a { margin: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>☕ BeanBloom Coffee</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Every Cup Tells a Story</h1>
+    <p>Freshly brewed happiness, one cup at a time.</p>
+    <a href="#products" class="btn">Explore Our Coffee</a>
+</section>
+
+<section id="about">
+    <h2>About BeanBloom</h2>
+    <p style="margin-top:20px">
+        We bring coffee lovers together with freshly roasted beans,
+        delicious beverages and memorable café experiences.
+    </p>
+</section>
+
+<section id="products">
+    <h2>Our Popular Products</h2>
+    <div class="products">
+        <div class="product">
+            <div class="emoji">☕</div>
+            <h3>Classic Coffee</h3>
+            <p>Rich and freshly brewed.</p>
+            <p>₹120</p>
+        </div>
+        <div class="product">
+            <div class="emoji">🥤</div>
+            <h3>Cold Coffee</h3>
+            <p>Refreshing and creamy.</p>
+            <p>₹150</p>
+        </div>
+        <div class="product">
+            <div class="emoji">🍫</div>
+            <h3>Mocha</h3>
+            <p>Coffee meets chocolate.</p>
+            <p>₹180</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Visit BeanBloom</h2>
+    <p style="margin:20px">
+        Have questions? We'd love to hear from you!
+    </p>
+    <a class="btn" href="mailto:hello@example.com">Contact Us</a>
+</section>
+
+<footer>
+    <p>© 2026 BeanBloom Coffee. Test Website.</p>
+</footer>
+
+</body>
+</html>
